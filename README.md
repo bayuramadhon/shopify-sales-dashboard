@@ -2,6 +2,8 @@
 
 Dashboard penjualan dan inventaris internal berbasis web yang menyinkronkan data produk aktif serta pesanan dari **Shopify Admin REST API** (`bayu-internal-store`) ke **PostgreSQL (Neon)** melalui **Prisma ORM**.
 
+**Live Demo:** [shopify-sales-dashboard-flame.vercel.app](https://shopify-sales-dashboard-flame.vercel.app)
+
 ## Fitur Utama
 - **Sinkronisasi Data Shopify:** Menarik produk aktif (`status=active`, limit 50) dan pesanan (`status=any`, limit 50) lewat `POST /api/sync`, lalu menyimpannya dengan mekanisme `upsert` Prisma ke Neon PostgreSQL.
 - **Ringkasan KPI Real-Time:** Menampilkan Total Pendapatan, Total Pesanan, Total Produk, dan indikator Stok Menipis (`≤ 5`).
